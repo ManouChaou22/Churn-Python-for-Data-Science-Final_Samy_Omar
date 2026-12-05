@@ -1,0 +1,31 @@
+# Churn prediction for a music streaming service
+
+Final project for *Python for Data Science*, École Polytechnique.
+Samy El Quitouni El Idrissi and Omar Benharbit.
+
+The data is an event log of a music streaming service (one row per action of a customer). The task,
+from the Kaggle competition, is to predict which customers cancel their subscription (visit the page
+"Cancellation Confirmation") in the 10 days after 20 November 2018. Submissions are scored with
+balanced accuracy.
+
+## Getting the data
+
+The data is not included in this repository: the files are too large for GitHub (about 740 MB) and
+belong to the competition.
+
+1. Download `train.parquet` and `test.parquet` from the competition page.
+2. Put them in the same folder as `churn.ipynb`.
+
+## Running the notebook
+
+Everything is in `churn.ipynb`, to be run from top to bottom. It was run with Python 3.14 and:
+
+| Library | Version |
+|---|---|
+| pandas | 3.0.5 |
+| numpy | 2.5.2 |
+| pyarrow | 26.0.1 |
+| scikit-learn | 1.9.0 |
+| matplotlib | 3.11.0 |
+
+Loading the data needs a few GB of memory, and the whole notebook will take a few minutes.
