@@ -13,7 +13,7 @@ balanced accuracy.
 The data is not included in this repository: the files are too large for GitHub (about 740 MB) and
 belong to the competition.
 
-1. Download `train.parquet` and `test.parquet` from the competition page.
+1. Download `train.parquet`, `test.parquet` and `example_submission.csv` from the competition page.
 2. Put them in the same folder as `churn.ipynb`.
 
 ## Running the notebook
@@ -27,5 +27,7 @@ Everything is in `churn.ipynb`, to be run from top to bottom. It was run with Py
 | pyarrow | 26.0.1 |
 | scikit-learn | 1.9.0 |
 | matplotlib | 3.11.0 |
+| lightgbm | 4.7.0 |
 
-Loading the data needs a few GB of memory, and the whole notebook will take a few minutes.
+Loading the data needs a few GB of memory. The whole notebook takes about 30 minutes, most of it in
+the gradient boosting of part 9.
