@@ -31,3 +31,12 @@ Everything is in `churn.ipynb`, to be run from top to bottom. It was run with Py
 
 Loading the data needs a few GB of memory. The whole notebook takes about an hour, most of it in
 the grid searches of parts 10 to 12 (the cells marked `# slow`).
+
+### Shorter run (about 25 minutes)
+
+Run the cells from top to bottom, but skip the ones whose first line is `# slow`. They only
+measure the scores of parts 10 to 12, which are already saved in the notebook. The cells that
+define the models are separate from them, so every other cell still runs, including the final
+submission of 12.1 (`submission_lgbm_whole_history_clean_with_10_nov.csv`). A skipped step simply
+has no row in the results table, and the step after it prints a short note instead of comparing
+the folds.
