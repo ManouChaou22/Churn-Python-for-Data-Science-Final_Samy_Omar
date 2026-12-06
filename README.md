@@ -29,5 +29,5 @@ Everything is in `churn.ipynb`, to be run from top to bottom. It was run with Py
 | matplotlib | 3.11.0 |
 | lightgbm | 4.7.0 |
 
-Loading the data needs a few GB of memory. The whole notebook takes about 30 minutes, most of it in
-the gradient boosting of part 9.
+Loading the data needs a few GB of memory. The whole notebook takes about an hour, most of it in
+the grid searches of parts 10 to 12 (the cells marked `# slow`).
